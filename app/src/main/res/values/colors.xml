@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="teal_900">#FF004D40</color>
+    <color name="teal_700">#FF00695C</color>
+    <color name="teal_100">#FFCDEBE6</color>
+    <color name="navy_900">#FF0D2B4E</color>
+    <color name="background">#FFF4F8F9</color>
+    <color name="surface_container">#FFE6EFF1</color>
+    <color name="text_secondary">#FF4A5A66</color>
+    <color name="outline">#FF6F8590</color>
+    <color name="outline_variant">#FFC9D6DB</color>
+    <color name="error">#FFB3261F</color>
+    <color name="ic_launcher_background">#FF0D2B4E</color>
+
+    <!-- Warna label kategori (selalu disertai teks nama kategori) -->
+    <color name="cat_penerangan">#FFFFE9A8</color>
+    <color name="cat_kebersihan">#FFCDEFD0</color>
+    <color name="cat_perabot">#FFFFD9C2</color>
+    <color name="cat_jaringan">#FFCFE3FF</color>
+    <color name="cat_lainnya">#FFE3E7EA</color>
+</resources>

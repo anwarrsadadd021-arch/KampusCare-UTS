@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ISI DENGAN DATA ANDA SEBELUM BUILD / DEMO -->
+    <string name="dev_name">ISI NAMA LENGKAP</string>
+    <string name="dev_nim">ISI NIM</string>
+    <string name="dev_class">TI24A</string>
+</resources>
